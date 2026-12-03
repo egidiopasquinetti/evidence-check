@@ -84,8 +84,7 @@ All of this happened before the first public commit. The intermediate versions w
 - **Known bugs, not security issues:**
   - a batch interrupted abruptly, or stopped in phase G, cannot be resumed and has to be rerun under a new name;
   - the SDK's cost is lost if it crashes before its final message;
-  - the other extractors keep running when one fails;
-  - Python 3.9 is not in the CI matrix.
+  - the other extractors keep running when one fails.
 
 ## Reporting a problem
 
