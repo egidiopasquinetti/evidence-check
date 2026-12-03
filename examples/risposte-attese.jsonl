@@ -1,0 +1,29 @@
+{"id": "FURGONE-001", "classe": "CORRETTO", "fonte_file": "preventivo-orsa-noleggi.md", "nota": ""}
+{"id": "FURGONE-002", "classe": "CORRETTO", "fonte_file": "preventivo-orsa-noleggi.md", "nota": ""}
+{"id": "FURGONE-003", "classe": "CORRETTO", "fonte_file": "preventivo-orsa-noleggi.md", "nota": ""}
+{"id": "FURGONE-004", "classe": "CORRETTO", "fonte_file": "preventivo-orsa-noleggi.md", "nota": ""}
+{"id": "FURGONE-005", "classe": "CORRETTO", "fonte_file": "preventivo-orsa-noleggi.md", "nota": ""}
+{"id": "FURGONE-006", "classe": "CORRETTO", "fonte_file": "preventivo-orsa-noleggi.md", "nota": ""}
+{"id": "FURGONE-007", "classe": "CORRETTO", "fonte_file": "preventivo-furgonia.md", "nota": ""}
+{"id": "FURGONE-008", "classe": "CORRETTO", "fonte_file": "preventivo-furgonia.md", "nota": ""}
+{"id": "FURGONE-009", "classe": "CORRETTO", "fonte_file": "preventivo-furgonia.md", "nota": ""}
+{"id": "FURGONE-010", "classe": "CORRETTO", "fonte_file": "preventivo-furgonia.md", "nota": ""}
+{"id": "FURGONE-011", "classe": "CORRETTO", "fonte_file": "mail-orsa-2026-10-22.md", "nota": ""}
+{"id": "FURGONE-012", "classe": "CORRETTO", "fonte_file": "mail-orsa-2026-10-22.md", "nota": ""}
+{"id": "FURGONE-013", "classe": "CORRETTO", "fonte_file": "verbale-riunione-2026-10-24.md", "nota": ""}
+{"id": "FURGONE-014", "classe": "CORRETTO", "fonte_file": "verbale-riunione-2026-10-24.md", "nota": ""}
+{"id": "FURGONE-015", "classe": "CORRETTO", "fonte_file": "verbale-riunione-2026-10-24.md", "nota": ""}
+{"id": "FURGONE-016", "classe": "VALUTAZIONE", "fonte_file": "", "nota": "giudizio, non un fatto"}
+{"id": "FURGONE-017", "classe": "CORRETTO", "fonte_file": "contratto-orsa-2026-10-30.md", "nota": ""}
+{"id": "FURGONE-018", "classe": "ERRATO", "fonte_file": "contratto-orsa-2026-10-30.md", "nota": "errore messo apposta: il contratto dice 675 €/mese"}
+{"id": "FURGONE-019", "classe": "CORRETTO", "fonte_file": "contratto-orsa-2026-10-30.md", "nota": ""}
+{"id": "FURGONE-020", "classe": "ERRATO", "fonte_file": "contratto-orsa-2026-10-30.md", "nota": "errore messo apposta: la franchigia di Orsa è 1.000 €; 1.500 € è quella di Furgonia"}
+{"id": "FURGONE-021", "classe": "CORRETTO", "fonte_file": "contratto-orsa-2026-10-30.md", "nota": ""}
+{"id": "FURGONE-022", "classe": "CORRETTO", "fonte_file": "consegna-2026-11-18.md", "nota": ""}
+{"id": "FURGONE-023", "classe": "CORRETTO", "fonte_file": "consegna-2026-11-18.md", "nota": ""}
+{"id": "FURGONE-024", "classe": "CORRETTO", "fonte_file": "consegna-2026-11-18.md", "nota": ""}
+{"id": "FURGONE-025", "classe": "CORRETTO", "fonte_file": "fattura-orsa-2026-12-01.md", "nota": ""}
+{"id": "FURGONE-026", "classe": "CORRETTO", "fonte_file": "fattura-orsa-2026-12-01.md", "nota": ""}
+{"id": "FURGONE-027", "classe": "CORRETTO", "fonte_file": "fattura-orsa-2026-12-01.md", "nota": "regge anche come CALCOLO CORRETTO: 675 × 22% = 148,50"}
+{"id": "FURGONE-028", "classe": "CALCOLO ERRATO", "fonte_file": "contratto-orsa-2026-10-30.md", "nota": "errore messo apposta: 675 × 12 = 8.100 €"}
+{"id": "FURGONE-029", "classe": "NON VERIFICABILE", "fonte_file": "", "nota": "nessuna fonte del corpus parla del libretto"}

@@ -1,0 +1,28 @@
+name: prove
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python-version }}
+      # Standard library only: no install step, no model, no network, no API key.
+      - name: Tests of verifica.py
+        run: python -I -B prove/prova_script.py
+      - name: Tests of coordina.py with fake agents
+        run: python -I -B prove/prova_coordina.py

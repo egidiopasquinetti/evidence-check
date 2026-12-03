@@ -1,0 +1,41 @@
+{
+  "lotto": "FURGONE",
+  "sigla": "esempio-furgone",
+  "titolo": "Pratica inventata: noleggio di un furgone",
+  "unita": {
+    "file": [
+      "examples/documento.md"
+    ],
+    "base": "examples"
+  },
+  "corpus": {
+    "da": [
+      "fonti=examples/corpus"
+    ]
+  },
+  "senza_web": true,
+  "elenco_per_verifica": "examples/elenco.jsonl",
+  "prime": 5,
+  "per_parte": 12,
+  "agenti_insieme": 2,
+  "tetto_usd": 5,
+  "tetto_agente_usd": 1,
+  "attesi": {
+    "affermazioni": 29,
+    "errori": 3,
+    "prove": 8
+  },
+  "riservati": [
+    "examples/risposte-attese.jsonl"
+  ],
+  "prove": {
+    "elenco": "examples/prove/prove.jsonl",
+    "chiave": "examples/prove/chiave.json",
+    "corpus": "examples/corpus"
+  },
+  "stima": {
+    "token_per_affermazione": 69442,
+    "usd_per_affermazione": 0.1,
+    "fonte": "corsa vera di questo esempio del 03/12/2026: 2,82 $ e 2.013.823 token per 29 affermazioni"
+  }
+}

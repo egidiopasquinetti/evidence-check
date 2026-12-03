@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""Comando `claude` finto per la prova del motore cli: legge le opzioni di -p e risponde in JSON, come `--output-format json`."""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import agente_finto  # noqa: E402
+
+argomenti = sys.argv[1:]
+if argomenti == ["--help"]:  # niente --effort: coordina.py non deve passarlo
+    print("Usage: claude [options]\n  -p --print\n  --output-format\n  --model\n  --system-prompt\n  --max-turns\n"
+          "  --allowedTools\n  --disallowedTools\n  --setting-sources\n  --max-budget-usd")
+    sys.exit(0)
+opzioni = dict(zip(argomenti[0::2], argomenti[1::2]))
+if "--effort" in opzioni:
+    print("error: unknown option '--effort'", file=sys.stderr)
+    sys.exit(2)
+testo = agente_finto.esegui(opzioni["--system-prompt"], opzioni["-p"], os.getcwd(), {
+    "model": opzioni["--model"], "allowed_tools": opzioni["--allowedTools"].split(","),
+    "disallowed_tools": opzioni["--disallowedTools"].split(","), "motore": "cli",
+    "env": {"ANTHROPIC_API_KEY": os.environ.get("ANTHROPIC_API_KEY", "")}})
+print(json.dumps({"type": "result", "subtype": "success", "is_error": False, "result": testo, "total_cost_usd": 0.02,
+                  "num_turns": 2, "session_id": "finta-cli", "usage": {"input_tokens": 500, "output_tokens": 100}}))

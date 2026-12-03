@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# output of real runs: batches, receipts, call log
+lotti/
+ricevute/
+# local settings and private orders
+limite-workspace.json
+ordini/
