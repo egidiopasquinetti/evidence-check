@@ -89,4 +89,4 @@ All of this happened before the first public commit. The intermediate versions w
 
 ## Reporting a problem
 
-Open an issue on this repository. If the problem can be exploited, describe the affected area without the exploit details and ask for a private channel. Only the latest commit on `main` is maintained.
+Report a vulnerability privately: open the repository's **Security** tab and choose **Report a vulnerability**. Please do not open a public issue for something that can be exploited. Bugs that are not security issues can go in a normal issue. Only the latest commit on `main` is maintained.
