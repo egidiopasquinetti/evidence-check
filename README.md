@@ -1,5 +1,8 @@
 # evidence-check
 
+[![tests](https://github.com/egidiopasquinetti/evidence-check/actions/workflows/prove.yml/badge.svg)](https://github.com/egidiopasquinetti/evidence-check/actions/workflows/prove.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 Checks a document claim by claim against its primary sources. A deterministic Python script does everything that can be counted; three Claude agents do only what needs reading. Before each batch the verifier must pass a set of fixed tests, a second agent re-reads a sample, and a spending cap stops the run before it overspends.
 
 Extracted from a private system. The code is the same; everything personal was removed and the example data in `examples/` is invented.
@@ -54,6 +57,17 @@ Every number below comes from the command next to it.
 | One real run of the example, 03/12/2026 (Haiku 5.5 extractor, Opus 5.5 verifier and re-checker) | fixed tests 8/8; 29 claims; the 3 planted errors found; 27 of 29 classes equal to the expected answers; engine cost $2.82; 4 min 43 s. Register and details in `examples/corsa-2026-12-03/` | `VERIFICA_SENZA_CHIAVE=1 python3 coordina.py run examples/ordine-esempio.json` (models vary between runs) |
 
 Results from the private system are not reported because they cannot be reproduced from here.
+
+### What the register says
+
+Four rows from the register of that run (`examples/corsa-2026-12-03/FURGONE.jsonl`): the three planted errors and one superseded figure. Claims and notes are translated; quotes are verbatim, since `verifica.py aggiungi` accepts a row only if its quote is in the source file.
+
+| Claim in the document | Class | Verbatim quote from the source | Agent's note |
+|---|---|---|---|
+| Rent: €657 a month plus VAT | ERRATO (wrong) | `Art. 3 — Canone: 675 €/mese più IVA, fatturato il primo giorno di ogni mese.` (contract) | The rent is €675: two digits swapped. The invoice's taxable amount agrees |
+| Kasko insurance excess: €1,500 per claim | ERRATO (wrong) | `Art. 5 — Assicurazione: Kasko con franchigia di 1.000 € per sinistro` (contract) | The contract says €1,000. The €1,500 the script found is in the other supplier's quote |
+| Yearly rent: €7,920 plus VAT | CALCOLO ERRATO (calculation wrong) | `Art. 3 — Canone: 675 €/mese più IVA` (contract) | 675 × 12 = 8,100. 7,920 is 660 × 12 |
+| Orsa Noleggi's quote: €690 a month plus VAT for 36 months | SUPERATO (superseded) | `come anticipato al telefono, se il contratto viene firmato entro il 31/10/2026 il canone dello Zeta Cargo 35 scende a 675 €/mese più IVA.` (mail of 22/10) | True of the first quote, but a later mail and the signed contract lowered the rent to €675. The expected answers say CORRETTO: one of the two rows where the run differs |
 
 ## Running it for real
 

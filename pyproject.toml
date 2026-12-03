@@ -1,0 +1,15 @@
+# Lint and type-check settings only: evidence-check is a set of scripts, not an installable package.
+# The same commands run locally and in CI: `ruff check` and `mypy`.
+
+[tool.ruff]
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+# Long lines and several statements on one line are the code's style.
+ignore = ["E501", "E701", "E702", "E731"]
+
+[tool.mypy]
+python_version = "3.9"
+files = ["coordina.py", "verifica.py", "prove/finti/agente_finto.py"]
+ignore_missing_imports = true

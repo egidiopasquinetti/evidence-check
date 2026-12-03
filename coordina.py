@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# evidence-check coordinator: phases A-G with Claude agents, fixed-test gates, spending caps, receipts and resume.
+# The code and its messages are in Italian; GLOSSARY.md maps commands, phases, classes and fields to English.
 """coordina.py — il coordinatore di evidence-check.
 
 Fa da script quello che altrimenti farebbe una persona con una sessione di Claude Code: le fasi A-G, la divisione

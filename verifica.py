@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# evidence-check deterministic part: units, claim lists, clues in the corpus, register rows, web pages, arithmetic.
+# The code and its messages are in Italian; GLOSSARY.md maps commands, phases, classes and fields to English.
 """verifica.py — la parte deterministica di evidence-check: verifica affermazione per affermazione.
 
 Prima lo script, poi gli agenti solo sul residuo. Solo libreria standard, Python 3.9+.
