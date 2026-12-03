@@ -9,11 +9,15 @@ permissions:
 
 jobs:
   prove:
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ["3.9", "3.10", "3.13"]
+        include:
+          - {python-version: "3.9", os: ubuntu-24.04}  # the last image with Python 3.9 builds
+          - {python-version: "3.10", os: ubuntu-latest}
+          - {python-version: "3.13", os: ubuntu-latest}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
