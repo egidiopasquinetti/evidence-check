@@ -100,6 +100,10 @@ The third command asks for the key and stores it in the Keychain. Edit `limite-w
 | `prove/` | the two test files and the fake agents |
 | `installa.sh`, `avvia.sh` | set up `.venv`; launch a run in the background |
 
+## Security
+
+How the agents are confined, what the review and the security scan before the first public commit found and fixed, and what is still open: see `SECURITY.md`.
+
 ## License
 
 MIT, see `LICENSE`.
